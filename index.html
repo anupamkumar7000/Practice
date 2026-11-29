@@ -1,96 +1,135 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anupam Portfolio</title>
 </head>
+
 <body>
 
-  <!-- Header & Navigation -->
-  <header id="top">
-    <h1>My Portfolio</h1>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+    <header>
+        <h1>Anupam Kumar</h1>
+        <p>Student | Future Web Developer</p>
 
-  <main>
-    <!-- About -->
-    <section id="about">
-      <h2>About Me</h2>
-      <img src="images/profile.png" alt="Profile photo of John Doe" class="profile-img" width="300" height="300">
-      <p>Hello! My name is Anupam Kumar. I am learning web development and this is my first portfolio website.</p>
-    </section>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <hr>
+    <main>
 
-    <!-- Skills -->
-    <section id="skills">
-      <h2>My Skills</h2>
-      <table class="skills-table">
-        <thead>
-          <tr><th>Skill</th><th>Level</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>HTML</td><td>Beginner</td></tr>
-          <tr><td>CSS</td><td>Beginner</td></tr>
-          <tr><td>JavaScript</td><td>Learning</td></tr>
-        </tbody>
-      </table>
-    </section>
+        <section id="about">
+            <h2>About Me</h2>
 
-    <hr>
+            <img src="images/profile.jpg"
+                 alt="Profile picture of Anupam Kumar"
+                 width="200">
 
-    <!-- Projects -->
-    <section id="projects">
-      <h2>My Projects</h2>
-      <article class="project-card">
-        <h3>Project 1</h3>
-        <p>A simple HTML &amp; CSS webpage.</p>
-      </article>
-      <article class="project-card">
-        <h3>Project 2</h3>
-        <p>Another awesome mini project.</p>
-      </article>
-    </section>
+            <p>
+                Hello! My name is Anupam Kumar.
+                I am a student who is interested in technology
+                and web development. I enjoy learning new skills,
+                exploring computers and creating websites.
+            </p>
+        </section>
 
-    <hr>
+        <section id="projects">
+            <h2>My Projects</h2>
 
-    <!-- Contact -->
-    <section id="contact">
-      <h2>Contact Me</h2>
-      <form action="#" method="post">
-        <table class="contact-table">
-          <tr>
-            <td><label for="name">Name:</label></td>
-            <td><input type="text" id="name" name="name" placeholder="Enter your name" required minlength="2"></td>
-          </tr>
-          <tr>
-            <td><label for="email">Email:</label></td>
-            <td><input type="email" id="email" name="email" placeholder="Enter your email" required></td>
-          </tr>
-          <tr>
-            <td><label for="message">Message:</label></td>
-            <td><textarea id="message" name="message" rows="3" placeholder="Write your message" required minlength="10"></textarea></td>
-          </tr>
-          <tr>
-            <td colspan="2"><button type="submit">Send</button></td>
-          </tr>
-        </table>
-      </form>
-    </section>
-  </main>
+            <article>
+                <h3>Portfolio Website</h3>
+                <p>A personal website to showcase my skills
+                and information about myself.</p>
+            </article>
 
-  <footer>
-    <p>&copy; 2026 John Doe</p>
-  </footer>
+            <article>
+                <h3>Weather App</h3>
+                <p>A website that displays weather information
+                for different cities.</p>
+            </article>
 
-  <a href="#top" class="back-to-top">&#8593; Back to Top</a>
+            <article>
+                <h3>Calculator</h3>
+                <p>A simple calculator for performing
+                basic mathematical operations.</p>
+            </article>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+
+            <table border="1">
+                <tr>
+                    <th>Skill</th>
+                    <th>Level</th>
+                </tr>
+
+                <tr>
+                    <td>HTML</td>
+                    <td>Beginner</td>
+                </tr>
+
+                <tr>
+                    <td>CSS</td>
+                    <td>Beginner</td>
+                </tr>
+
+                <tr>
+                    <td>JavaScript</td>
+                    <td>Beginner</td>
+                </tr>
+
+                <tr>
+                    <td>C Programming</td>
+                    <td>Beginner</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Name:</label>
+                <input type="text"
+                       id="name"
+                       name="name"
+                       placeholder="Enter your name"
+                       required>
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Enter your email"
+                       required>
+                <br><br>
+
+                <label for="message">Message:</label>
+                <textarea id="message"
+                          name="message"
+                          placeholder="Write your message"
+                          required></textarea>
+                <br><br>
+
+                <button type="submit">Submit</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Anupam Kumar. All rights reserved.</p>
+    </footer>
 
 </body>
 </html>
