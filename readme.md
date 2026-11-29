@@ -9,7 +9,7 @@ portfolio-project/
 ├── style.css
 ├── README.md
 └── images/
-    └── profile.svg
+    └── profile.jpg
 ```
 
 ## Features
@@ -21,10 +21,8 @@ portfolio-project/
 - Skills table with alternating row colours
 - Contact form with labels, placeholders and validation (`required`, `minlength`, `type="email"`)
 - Fixed "Back to Top" button, smooth scrolling
-- Responsive layout for small screens
 
 ## How to Run
 Open `index.html` in any browser.
 
-## Author
-Your Name – Your Roll Number
+## author Anupam
